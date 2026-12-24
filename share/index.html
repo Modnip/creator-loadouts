@@ -18,7 +18,9 @@
   body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.45; }
   main { max-width: 640px; margin: 0 auto; padding: 32px 20px 48px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
-  .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--accent); margin-bottom: 18px; text-decoration: none; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; color: var(--accent); margin-bottom: 18px; text-decoration: none; }
+  .brand img { width: 32px; height: 32px; image-rendering: pixelated; }
+  .note a { color: var(--accent); }
   h1 { margin: 0 0 4px; font-size: 24px; }
   .meta { color: var(--muted); margin: 0 0 18px; }
   .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 20px; }
@@ -40,9 +42,9 @@
 </head>
 <body>
 <main>
-  <a class="brand" href="https://github.com/Modnip/modnip">Modnip</a>
+  <a class="brand" href="https://modnip.app"><img src="logo.png" alt="">Modnip</a>
   <div class="card" id="card"><p class="meta">Loading…</p></div>
-  <p class="note">Modnip is a free mod manager. Opening the loadout in Modnip lets you install these mods from their own sites. No mod files are stored here: the loadout is just a list of links, carried in this page's address.</p>
+  <p class="note">Modnip is a free mod manager. Opening the loadout in Modnip lets you install these mods from their own sites. No mod files are stored here: the loadout is just a list of links, carried in this page's address. Learn more at <a href="https://modnip.app">modnip.app</a>.</p>
 </main>
 <script>
   // The loadout travels after the # in the address, so it never reaches a server.
