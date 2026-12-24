@@ -1,11 +1,27 @@
 {
   "version": 1,
+  "creators": [
+    {
+      "id": "bellular-warcraft",
+      "name": "Bellular Warcraft",
+      "url": "https://www.youtube.com/@Bellular-Warcraft",
+      "bio": "World of Warcraft news, guides and analysis from the Bellular team, with tested addon lists for each new launch.",
+      "avatar": "",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://bellular.games"
+        }
+      ]
+    }
+  ],
   "loadouts": [
     {
       "id": "bellular-warcraft-forever-day-one",
       "name": "World of Warcraft: Forever Day 1 Addons",
       "game": "wow-forever",
       "creator": "Bellular Warcraft",
+      "creatorId": "bellular-warcraft",
       "creatorUrl": "https://www.youtube.com/@Bellular-Warcraft",
       "videoUrl": "https://www.youtube.com/watch?v=1GEmk7Fci2E",
       "thumbnail": "https://i.ytimg.com/vi/1GEmk7Fci2E/hqdefault.jpg",

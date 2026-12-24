@@ -21,7 +21,7 @@ Suggestions are reviewed before they're added.
 | `id` | Unique, lower-case with dashes |
 | `name` | The loadout's name |
 | `game` | Modnip's game key, like `wow-forever`, `wow-retail`, `stardew`, `valheim`, `silksong` |
-| `creator`, `creatorUrl` | Who made it, and their channel |
+| `creator`, `creatorId`, `creatorUrl` | Who made it (and their entry in `creators`), and their channel |
 | `videoUrl`, `thumbnail` | The video, and its thumbnail image |
 | `summary` | One or two sentences, in our own words |
 | `added` | Date added, `YYYY-MM-DD` |
@@ -29,6 +29,18 @@ Suggestions are reviewed before they're added.
 
 Mod links must be pages on Nexus Mods, CurseForge or Thunderstore, for the loadout's game.
 
+`creators` lists the creators: an `id`, `name`, `url` (their channel), a short `bio` in our own words, an optional `avatar` image, and `links` (each a `label` and `url`).
+
 ## For creators
 
 If you're a creator and want your loadout changed or removed, open an issue and it'll be done.
+
+## Shared loadouts
+
+Anyone can share one of their own loadouts from Modnip (the **Share** button next to the loadout). That makes a link to `share/` on this site, which shows the loadout and an **Open in Modnip** button. The loadout itself travels after the `#` in the link, so it's never sent to or stored on a server.
+
+To show a loadout on your own website, embed the same link with `?embed`:
+
+```html
+<iframe src="https://modnip.github.io/creator-loadouts/share/?embed#YOUR-CODE" width="420" height="360" style="border:0"></iframe>
+```
