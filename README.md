@@ -4,13 +4,11 @@ Mod lists from creators' videos, for [Modnip](https://github.com/Modnip/modnip).
 
 Each loadout credits its creator and links to their video. Only the list of mod links is kept here: no video descriptions, and no mod files.
 
-## Suggesting a loadout
+## Who makes them
 
-The easiest way is from Modnip itself: open a game, go to **Creators → From a video…**, paste the video link, and choose **Suggest for Creator Loadouts**. That opens an issue here with the loadout filled in.
+Creator loadouts are picked and made by Modnip, and suggestions aren't being taken at the moment.
 
-You can also [open an issue](../../issues/new/choose) by hand with the video link and the game.
-
-Suggestions are reviewed before they're added.
+Loadouts people share with each other are separate: they live in the link itself (`https://modnip.app/share/#…`), aren't stored anywhere, and are only added by the people who open them.
 
 ## Format
 
@@ -38,10 +36,10 @@ If you're a creator and want your loadout changed or removed, open an issue and 
 
 ## Shared loadouts
 
-Anyone can share one of their own loadouts from Modnip (the **Share** button next to the loadout). That makes a link to `share/` on this site, which shows the loadout and an **Open in Modnip** button. The loadout itself travels after the `#` in the link, so it's never sent to or stored on a server.
+Shared loadouts aren't kept here. Modnip's **Share** button makes a link to https://modnip.app/share/, and the loadout travels after the `#` in the link, so it's never sent to or stored on a server. Older links to this repository's share page still open in Modnip.
 
-To show a loadout on your own website, embed the same link with `?embed`:
+To show a shared loadout on your own website, embed its link with `?embed`:
 
 ```html
-<iframe src="https://modnip.github.io/creator-loadouts/share/?embed#YOUR-CODE" width="420" height="360" style="border:0"></iframe>
+<iframe src="https://modnip.app/share/?embed#YOUR-CODE" width="420" height="360" style="border:0"></iframe>
 ```
