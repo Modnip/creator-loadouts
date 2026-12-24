@@ -1,100 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Modnip loadout</title>
-<meta name="description" content="A mod loadout shared from Modnip.">
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #f5f3ff; --card: #ffffff; --text: #1f1e1d; --muted: #6b6a75; --accent: #7c6cf0; --line: rgba(31, 30, 29, 0.1);
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #17161d; --card: #22212b; --text: #ecebf3; --muted: #a3a1b2; --accent: #a99cff; --line: rgba(255, 255, 255, 0.08); }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.45; }
-  main { max-width: 640px; margin: 0 auto; padding: 32px 20px 48px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
-  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; color: var(--accent); margin-bottom: 18px; text-decoration: none; }
-  .brand img { width: 32px; height: 32px; image-rendering: pixelated; }
-  .note a { color: var(--accent); }
-  h1 { margin: 0 0 4px; font-size: 24px; }
-  .meta { color: var(--muted); margin: 0 0 18px; }
-  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 20px; }
-  .button { display: inline-flex; align-items: center; padding: 10px 18px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); color: var(--text); }
-  .button.primary { background: var(--accent); color: #fff; border-color: transparent; }
-  ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-  li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 2px; border-bottom: 1px solid var(--line); }
-  li a { color: var(--text); text-decoration: none; }
-  li a:hover { color: var(--accent); }
-  .site { color: var(--muted); font-size: 13px; white-space: nowrap; }
-  .note { color: var(--muted); font-size: 13px; margin: 16px 0 0; }
-  .error { color: #c0392b; }
-  /* Embedded on another site: just the card. */
-  body.embed main { padding: 0; max-width: none; }
-  body.embed .card { border-radius: 12px; }
-  body.embed .note, body.embed .brand { display: none; }
-  body.embed ul { max-height: 220px; overflow-y: auto; }
-</style>
+<!-- Shared loadouts moved to modnip.app. The loadout is after the #, which a server-side
+     redirect would lose, so this page forwards it in the browser. -->
+<script>location.replace("https://modnip.app/share/" + location.search + location.hash);</script>
 </head>
-<body>
-<main>
-  <a class="brand" href="https://modnip.app"><img src="logo.png" alt="">Modnip</a>
-  <div class="card" id="card"><p class="meta">Loading…</p></div>
-  <p class="note">Modnip is a free mod manager. Opening the loadout in Modnip lets you install these mods from their own sites. No mod files are stored here: the loadout is just a list of links, carried in this page's address. Learn more at <a href="https://modnip.app">modnip.app</a>.</p>
-</main>
-<script>
-  // The loadout travels after the # in the address, so it never reaches a server.
-  const GAMES = {
-    "wow-retail": "World of Warcraft", "wow-forever": "World of Warcraft: Forever", "stardew": "Stardew Valley",
-    "hollow-knight": "Hollow Knight", "silksong": "Hollow Knight: Silksong", "valheim": "Valheim", "railroader": "Railroader",
-    "fs22": "Farming Simulator 22", "msfs2020": "Flight Simulator 2020", "msfs2024": "Flight Simulator 2024",
-    "halo-ce": "Halo: Combat Evolved", "freelancer": "Freelancer",
-  };
-  const SITES = { nexus: "Nexus Mods", curseforge: "CurseForge", thunderstore: "Thunderstore" };
-  const card = document.getElementById("card");
-  if (new URLSearchParams(location.search).has("embed")) document.body.classList.add("embed");
-
-  function decode(code) {
-    const b64 = code.replace(/-/g, "+").replace(/_/g, "/");
-    const bytes = Uint8Array.from(atob(b64 + "===".slice((b64.length + 3) % 4)), (c) => c.charCodeAt(0));
-    return JSON.parse(new TextDecoder().decode(bytes));
-  }
-  function pageUrl(site, game, id) {
-    if (site === "nexus") return `https://www.nexusmods.com/${game}/mods/${id}`;
-    if (site === "thunderstore") { const [owner, ...name] = id.split("-"); return `https://thunderstore.io/c/${game}/p/${owner}/${name.join("-")}/`; }
-    return /^\d+$/.test(id) ? `https://www.curseforge.com/projects/${id}` : `https://www.curseforge.com/${game}/addons/${id}`;
-  }
-  function el(tag, attrs, ...kids) {
-    const e = document.createElement(tag);
-    for (const [k, v] of Object.entries(attrs || {})) e.setAttribute(k, v);
-    for (const k of kids) e.append(k);
-    return e;
-  }
-
-  try {
-    const code = location.hash.slice(1);
-    if (!code) throw new Error("This link has no loadout in it.");
-    const s = decode(code);
-    if (s.v !== 1 || !Array.isArray(s.m)) throw new Error("This loadout was made by a newer Modnip.");
-    const game = GAMES[s.g] || "a game";
-    document.title = `${s.n} · Modnip loadout`;
-    card.replaceChildren(
-      el("h1", {}, s.n),
-      el("p", { class: "meta" }, `${game} · ${s.m.length} mod${s.m.length === 1 ? "" : "s"}`),
-      el("div", { class: "actions" },
-        el("a", { class: "button primary", href: `modnip://loadout#${code}` }, "Open in Modnip"),
-        el("a", { class: "button", href: "https://github.com/Modnip/modnip/releases/latest", target: "_blank", rel: "noopener" }, "Get Modnip"),
-      ),
-      el("ul", {}, ...s.m.map(([site, g, id, name]) =>
-        el("li", {}, el("a", { href: pageUrl(site, g, id), target: "_blank", rel: "noopener noreferrer" }, name || id), el("span", { class: "site" }, SITES[site] || site)))),
-    );
-  } catch (e) {
-    card.replaceChildren(el("p", { class: "error" }, e instanceof SyntaxError || e instanceof DOMException ? "This loadout link is damaged. It may have been cut short when it was copied." : e.message));
-  }
-</script>
+<body style="font: 15px/1.5 system-ui, sans-serif; padding: 40px; text-align: center">
+<p>Shared loadouts have moved. <a id="go" href="https://modnip.app/share/">Open this loadout on modnip.app</a>.</p>
+<script>document.getElementById("go").href = "https://modnip.app/share/" + location.search + location.hash;</script>
 </body>
 </html>
