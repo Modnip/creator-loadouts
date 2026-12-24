@@ -13,6 +13,14 @@
           "url": "https://bellular.games"
         }
       ]
+    },
+    {
+      "id": "stacyplays",
+      "name": "stacyplays",
+      "url": "https://www.youtube.com/@stacyplays",
+      "bio": "Family-friendly Minecraft videos, best known for the long-running DogCraft series about rescuing and caring for dogs.",
+      "avatar": "",
+      "links": []
     }
   ],
   "loadouts": [
@@ -45,6 +53,43 @@
         { "url": "https://www.curseforge.com/wow/addons/details", "name": "Details! Damage Meter", "group": "Training, dungeons and questing" },
         { "url": "https://www.curseforge.com/wow/addons/spoken", "name": "Spoken", "group": "Quest voiceover" },
         { "url": "https://www.curseforge.com/wow/addons/spoken-english", "name": "Spoken English voice packs", "group": "Quest voiceover", "note": "install via the CurseForge app" }
+      ]
+    },
+    {
+      "id": "stacyplays-dogcraft",
+      "name": "DogCraft",
+      "game": "minecraft-java",
+      "creator": "stacyplays",
+      "creatorId": "stacyplays",
+      "creatorUrl": "https://www.youtube.com/@stacyplays",
+      "videoUrl": "",
+      "thumbnail": "",
+      "summary": "The mods behind Stacy's DogCraft series on Minecraft 1.7.10 with Forge: dogs and animals, new biomes, decorating, and helpful villagers.",
+      "added": "2026-12-24",
+      "minecraft": "1.7.10-forge",
+      "mods": [
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/doggy-talents", "name": "Doggy Talents", "group": "Dogs and animals" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/wild-mobs-mod", "name": "Wild Mobs", "group": "Dogs and animals" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/baby-animals", "name": "Baby Animals", "group": "Dogs and animals" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/copious-dogs-reforged", "name": "Copious Dogs Reforged", "group": "Dogs and animals", "note": "A 1.7.10 remake of Copious Dogs, seen in later episodes" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/extrabiomesxl", "name": "ExtrabiomesXL", "group": "Biomes and exploration" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/adventure-backpack", "name": "Adventure Backpack", "group": "Biomes and exploration" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/natures-compass", "name": "Nature's Compass", "group": "Biomes and exploration" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/journeymap", "name": "JourneyMap", "group": "Biomes and exploration" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/et-futurum-requiem", "name": "Et Futurum Requiem", "group": "Biomes and exploration", "note": "The maintained version of Et Futurum" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/decocraft", "name": "Decocraft", "group": "Building and decoration" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/bibliocraft", "name": "BiblioCraft", "group": "Building and decoration" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/bibliocraft-bibliowoods-extrabiomesxl-edition", "name": "BiblioWoods ExtraBiomesXL Edition", "group": "Building and decoration", "note": "requires BiblioCraft and ExtrabiomesXL" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/chisel", "name": "Chisel", "group": "Building and decoration" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/fairy-lights", "name": "Fairy Lights", "group": "Building and decoration" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/worldedit", "name": "WorldEdit", "group": "Building and decoration" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/custom-npcs", "name": "Custom NPCs", "group": "NPCs and world" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/custom-trades-mod", "name": "Custom Trades", "group": "NPCs and world" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/treecapitator", "name": "Treecapitator", "group": "NPCs and world" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/netherportalfix", "name": "NetherPortalFix", "group": "NPCs and world" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/notenoughitems", "name": "NotEnoughItems", "group": "Utilities and performance" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/codechickencore", "name": "CodeChickenCore", "group": "Utilities and performance", "note": "required by NotEnoughItems" },
+        { "url": "https://www.curseforge.com/minecraft/mc-mods/betterfps", "name": "BetterFps", "group": "Utilities and performance" }
       ]
     }
   ]
