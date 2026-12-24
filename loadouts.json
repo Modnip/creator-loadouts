@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "loadouts": [
+    {
+      "id": "bellular-warcraft-forever-day-one",
+      "name": "Day 1 of Forever",
+      "game": "wow-forever",
+      "creator": "Bellular Warcraft",
+      "creatorUrl": "https://www.youtube.com/@Bellular-Warcraft",
+      "videoUrl": "https://www.youtube.com/watch?v=1GEmk7Fci2E",
+      "thumbnail": "https://i.ytimg.com/vi/1GEmk7Fci2E/hqdefault.jpg",
+      "summary": "The addons Bellular tested on the Forever beta: quest dialogue, a full UI overhaul, better bags, and questing tools.",
+      "added": "2026-12-24",
+      "mods": [
+        { "url": "https://www.curseforge.com/wow/addons/dialogkey-numy-edition", "name": "DialogKey (Numy Edition)", "group": "Dialogue and UI" },
+        { "url": "https://www.curseforge.com/wow/addons/dialogueui", "name": "Dialogue UI", "group": "Dialogue and UI" },
+        { "url": "https://www.curseforge.com/wow/addons/forever-quest-tint", "name": "Forever Quest Tint", "group": "Dialogue and UI" },
+        { "url": "https://www.curseforge.com/wow/addons/eqol", "name": "Enhance QoL", "group": "Dialogue and UI" },
+        { "url": "https://www.curseforge.com/wow/addons/ellesmereui", "name": "EllesmereUI", "group": "Dialogue and UI" },
+        { "url": "https://www.curseforge.com/wow/addons/ellesmereui-forever-essentials", "name": "EllesmereUI Standalone Forever Essentials", "group": "Dialogue and UI" },
+        { "url": "https://www.curseforge.com/wow/addons/baganator", "name": "Baganator", "group": "Bags, auctions and chat" },
+        { "url": "https://www.curseforge.com/wow/addons/syndicator", "name": "Syndicator", "group": "Bags, auctions and chat", "note": "required by Baganator" },
+        { "url": "https://www.curseforge.com/wow/addons/auctionator", "name": "Auctionator", "group": "Bags, auctions and chat" },
+        { "url": "https://www.curseforge.com/wow/addons/chattynator", "name": "Chattynator", "group": "Bags, auctions and chat" },
+        { "url": "https://www.curseforge.com/wow/addons/whats-training", "name": "What's Training?", "group": "Training, dungeons and questing" },
+        { "url": "https://www.curseforge.com/wow/addons/dungeonjournal", "name": "DungeonJournal", "group": "Training, dungeons and questing" },
+        { "url": "https://www.curseforge.com/wow/addons/questie", "name": "Questie", "group": "Training, dungeons and questing" },
+        { "url": "https://www.curseforge.com/wow/addons/gatherlite", "name": "GatherLite", "group": "Training, dungeons and questing" },
+        { "url": "https://www.curseforge.com/wow/addons/details", "name": "Details! Damage Meter", "group": "Training, dungeons and questing" },
+        { "url": "https://www.curseforge.com/wow/addons/spoken", "name": "Spoken", "group": "Quest voiceover" },
+        { "url": "https://www.curseforge.com/wow/addons/spoken-english", "name": "Spoken English voice packs", "group": "Quest voiceover", "note": "install via the CurseForge app" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+name: Suggest a loadout
+description: A creator's mod list from a video
+labels: [suggestion]
+body:
+  - type: input
+    id: video
+    attributes:
+      label: Video link
+      placeholder: https://www.youtube.com/watch?v=...
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      placeholder: World of Warcraft: Forever
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: For example, which mods are optional.
